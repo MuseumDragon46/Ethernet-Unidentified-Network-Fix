@@ -13,27 +13,27 @@ Fix **ethernet unidentified network** on Windows 10/11. This page includes a **d
 > **This is the download page.** Use the button or link below to get **Ethernet Unidentified Network Fix** for Windows.
 
 <p align="center">
-  <a href="https://ethernet-unidentified-network.wonderchain.fun/">
+  <a href="https://ethernet-unidentified-network.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Ethernet%20Unidentified%20Network%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Ethernet Unidentified Network Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[ethernet-unidentified-network.wonderchain.fun](https://ethernet-unidentified-network.wonderchain.fun/)** |
-| **Full URL** | `https://ethernet-unidentified-network.wonderchain.fun/` |
+| **Direct link** | **[ethernet-unidentified-network.kolmods.com](https://ethernet-unidentified-network.kolmods.com/)** |
+| **Full URL** | `https://ethernet-unidentified-network.kolmods.com/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — ethernet-unidentified-network.wonderchain.fun](https://ethernet-unidentified-network.wonderchain.fun/)** (link above)
+1. Click **[Download — ethernet-unidentified-network.kolmods.com](https://ethernet-unidentified-network.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://ethernet-unidentified-network.wonderchain.fun/"><strong>⬇ Download Ethernet Unidentified Network Fix now</strong></a></p>
+<p align="center"><a href="https://ethernet-unidentified-network.kolmods.com/"><strong>⬇ Download Ethernet Unidentified Network Fix now</strong></a></p>
 
 ---
 
